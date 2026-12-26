@@ -15,3 +15,23 @@ techfest-key
 crash.log
 ansible/inventory.ini
 *.retry
+
+# Terraform sensitive files
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfvars
+*.tfvars.json
+crash.log
+
+# Private keys and credentials
+*.pem
+*.key
+**/.ssh/
+techfest-key
+techfest-ansible
+.env
+
+# Generated inventory
+ansible/inventory.ini

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>University Tech Fest 2026</title>
+<style>
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #eef3f8;
+    color: #203047;
+    text-align: center;
+}
+header {
+    background: #14243b;
+    color: white;
+    padding: 55px 20px;
+}
+header h1 {
+    font-size: 42px;
+}
+.tagline {
+    color: #5eead4;
+    letter-spacing: 3px;
+}
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 35px 20px;
+}
+.card {
+    background: white;
+    padding: 25px;
+    width: 240px;
+    border-radius: 12px;
+    border-top: 4px solid #0d9488;
+    box-shadow: 0 4px 15px #00000012;
+}
+.server {
+    background: #14243b;
+    color: white;
+    margin: 20px auto;
+    padding: 25px;
+    width: 85%;
+    max-width: 800px;
+    border-radius: 12px;
+}
+.hostname {
+    color: #5eead4;
+    font-size: 24px;
+    font-weight: bold;
+}
+footer {
+    padding: 25px;
+    color: #64748b;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <p class="tagline">INNOVATE - CREATE - CONNECT</p>
+    <h1>University Tech Fest 2026</h1>
+    <p>Technology Meets Innovation</p>
+</header>
+
+<section class="cards">
+    <div class="card">
+        <h2>Coding</h2>
+        <p>Programming challenges and competitions.</p>
+    </div>
+    <div class="card">
+        <h2>Robotics</h2>
+        <p>Explore automation and intelligent machines.</p>
+    </div>
+    <div class="card">
+        <h2>Innovation</h2>
+        <p>Discover creative technology projects.</p>
+    </div>
+</section>
+
+<section class="server">
+    <h3>Automated Cloud Deployment</h3>
+    <p>Currently served by:</p>
+    <p class="hostname">{{ ansible_hostname }}</p>
+    <p>Powered by AWS, Terraform and Ansible</p>
+</section>
+
+<footer>
+    Cloud Computing | Lab 15 | Tech Fest
+</footer>
+
+</body>
+</html>
