@@ -19,6 +19,11 @@ jobs:
       - name: Setup Terraform
         uses: hashicorp/setup-terraform@v3
 
+      - name: Generate temporary SSH key
+        run: |
+          mkdir -p ~/.ssh
+          ssh-keygen -t ed25519 -f ~/.ssh/techfest-key -N ""
+
       - name: Initialize Terraform
         run: terraform init -backend=false
 
